@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%" style="background-color: #1e1e1e; font-family: 'Segoe UI', Arial, sans-serif;">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#88c0d0" />
+    </marker>
+    <marker id="arrow-red" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#bf616a" />
+    </marker>
+  </defs>
+
+  <text x="400" y="40" fill="#eceff4" font-size="20" font-weight="bold" text-anchor="middle">3. Organigram (Software Hierarchy)</text>
+
+  <!-- Level 1 -->
+  <rect x="300" y="70" width="200" height="50" rx="5" fill="#434c5e" stroke="#ebcb8b" stroke-width="2"/>
+  <text x="400" y="100" fill="#ebcb8b" font-size="14" font-weight="bold" text-anchor="middle">Main() / Superloop</text>
+
+  <!-- Level 2 -->
+  <rect x="150" y="170" width="150" height="40" rx="5" fill="#3b4252" stroke="#88c0d0" stroke-width="2"/>
+  <text x="225" y="195" fill="#88c0d0" font-size="12" font-weight="bold" text-anchor="middle">Adaptive Controller</text>
+
+  <rect x="500" y="170" width="150" height="40" rx="5" fill="#3b4252" stroke="#88c0d0" stroke-width="2"/>
+  <text x="575" y="195" fill="#88c0d0" font-size="12" font-weight="bold" text-anchor="middle">Consumer Pipeline</text>
+
+  <!-- Level 3 -->
+  <rect x="360" y="270" width="120" height="40" rx="5" fill="#4c566a" stroke="#81a1c1" stroke-width="1"/>
+  <text x="420" y="295" fill="#eceff4" font-size="12" text-anchor="middle">Validator</text>
+
+  <rect x="500" y="270" width="120" height="40" rx="5" fill="#4c566a" stroke="#81a1c1" stroke-width="1"/>
+  <text x="560" y="295" fill="#eceff4" font-size="12" text-anchor="middle">Aggregator</text>
+
+  <rect x="640" y="270" width="120" height="40" rx="5" fill="#4c566a" stroke="#81a1c1" stroke-width="1"/>
+  <text x="700" y="295" fill="#eceff4" font-size="12" text-anchor="middle">Framer (COBS/CRC)</text>
+
+  <rect x="50" y="270" width="120" height="40" rx="5" fill="#3b4252" stroke="#a3be8c" stroke-width="2"/>
+  <text x="110" y="295" fill="#a3be8c" font-size="12" text-anchor="middle">Sensor ISRs (Producers)</text>
+
+  <!-- Level 4 (HAL / Hardware) -->
+  <rect x="50" y="370" width="120" height="40" rx="5" fill="#2e3440" stroke="#8fbcbb" stroke-width="2"/>
+  <text x="110" y="395" fill="#8fbcbb" font-size="12" text-anchor="middle">EXTI / ADC (HAL)</text>
+
+  <rect x="640" y="370" width="120" height="40" rx="5" fill="#2e3440" stroke="#8fbcbb" stroke-width="2"/>
+  <text x="700" y="395" fill="#8fbcbb" font-size="12" text-anchor="middle">UART TX (HAL)</text>
+
+  <!-- Shared Resource -->
+  <rect x="250" y="370" width="200" height="60" rx="5" fill="#bf616a" fill-opacity="0.2" stroke="#bf616a" stroke-width="2"/>
+  <text x="350" y="395" fill="#bf616a" font-size="14" font-weight="bold" text-anchor="middle">Ring Buffer (SRAM)</text>
+  <text x="350" y="415" fill="#eceff4" font-size="10" text-anchor="middle">Shared Resource Contention</text>
+
+  <!-- Lines -->
+  <line x1="400" y1="120" x2="225" y2="170" stroke="#88c0d0" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="400" y1="120" x2="575" y2="170" stroke="#88c0d0" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <line x1="575" y1="210" x2="420" y2="270" stroke="#88c0d0" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="575" y1="210" x2="560" y2="270" stroke="#88c0d0" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="575" y1="210" x2="700" y2="270" stroke="#88c0d0" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <line x1="110" y1="310" x2="110" y2="370" stroke="#88c0d0" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="700" y1="310" x2="700" y2="370" stroke="#88c0d0" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Contention pointers -->
+  <line x1="170" y1="290" x2="250" y2="380" stroke="#bf616a" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-red)"/>
+  <line x1="420" y1="310" x2="350" y2="370" stroke="#bf616a" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrow-red)"/>
+</svg>

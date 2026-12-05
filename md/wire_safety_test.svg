@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="100%" height="100%" style="font-family: 'Courier New', Courier, monospace;">
+  <!-- Terminal Window Background -->
+  <rect x="0" y="0" width="600" height="250" rx="8" fill="#1e1e1e" stroke="#4c566a" stroke-width="2"/>
+  
+  <!-- Terminal Header -->
+  <rect x="0" y="0" width="600" height="30" rx="8" fill="#2e3440"/>
+  <rect x="0" y="15" width="600" height="15" fill="#2e3440"/> <!-- Square bottom corners -->
+  <circle cx="20" cy="15" r="6" fill="#bf616a"/>
+  <circle cx="40" cy="15" r="6" fill="#ebcb8b"/>
+  <circle cx="60" cy="15" r="6" fill="#a3be8c"/>
+  <text x="300" y="20" fill="#d8dee9" font-size="12" text-anchor="middle" font-family="sans-serif">bash - test_framer.exe</text>
+
+  <!-- Terminal Output Content -->
+  <g font-size="14" fill="#eceff4">
+    <text x="20" y="60">=========================================</text>
+    <text x="20" y="80"> WIRE SAFETY TEST (COBS + CRC-16)        </text>
+    <text x="20" y="100">=========================================</text>
+    
+    <text x="20" y="130"><tspan fill="#a3be8c">[PASS]</tspan> Frame Encoded (len: 17 bytes, includes COBS delimiter)</text>
+    <text x="20" y="150"><tspan fill="#a3be8c">[PASS]</tspan> Frame Decoded successfully (CRC Match)</text>
+    <text x="20" y="170"><tspan fill="#a3be8c">[PASS]</tspan> CRC-16 correctly rejected corrupted frame</text>
+    <text x="20" y="190"><tspan fill="#a3be8c">[PASS]</tspan> Truncated frame safely rejected</text>
+    
+    <text x="20" y="225" fill="#a3be8c" font-weight="bold">All Wire Safety tests passed!</text>
+  </g>
+</svg>

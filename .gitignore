@@ -1,0 +1,32 @@
+# Ignore large installer and zip files
+*.exe
+*.zip
+*.docx
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# Database (Don't commit the live SQLite DB)
+*.db
+sensor_data.db
+
+# C/C++ Build Artifacts
+*.o
+*.obj
+*.out
+*.elf
+*.map
+*.bin
+*.hex
+Debug/
+Release/
+.settings/
+
+# VS Code / IDEs
+.vscode/
+.idea/
+*.launch

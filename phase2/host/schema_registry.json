@@ -1,0 +1,17 @@
+{
+  "0": {
+    "name": "DHT22_Temp",
+    "type": "float",
+    "unit": "C"
+  },
+  "1": {
+    "name": "DHT22_Hum",
+    "type": "float",
+    "unit": "%"
+  },
+  "2": {
+    "name": "LDR",
+    "type": "int",
+    "unit": "raw"
+  }
+}
